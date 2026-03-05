@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .bloco { border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; border-radius: 8px; }
+        .status { color: blue; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Painel de Controle de Voos</h1>
+
+    <!-- Seção Jato -->
+    <div class="bloco">
+        <h2>Controle: Jato Executivo</h2>
+        <button onclick="controlarJato('decolar')">Decolar</button>
+        <button onclick="controlarJato('super')">Ativar Supersônico</button>
+        <button onclick="controlarJato('normal')">Desativar Supersônico</button>
+        <p id="statusJato" class="status">Aguardando comando...</p>
+    </div>
+
+    <!-- Seção Carga -->
+    <div class="bloco">
+        <h2>Controle: Voo de Carga</h2>
+        <p>Capacidade Máxima: 5000kg</p>
+        <input type="number" id="pesoCarga" placeholder="Peso em kg">
+        <button onclick="carregarCarga()">Embarcar Carga</button>
+        <p id="statusCarga" class="status">Carga atual: 0/5000kg</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
